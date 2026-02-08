@@ -1,0 +1,432 @@
+.movie-details {
+  padding: 2rem;
+  background: linear-gradient(135deg, #141414 0%, #1a1a2e 100%);
+  min-height: 100vh;
+}
+
+.movie-details .container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.back-link {
+  color: #888;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+  padding: 0.5rem 1rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  transition: all 0.3s;
+}
+
+.back-link:hover {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.movie-content {
+  display: grid;
+  grid-template-columns: 350px 1fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+.poster-container {
+  position: sticky;
+  top: 100px;
+}
+
+.poster {
+  width: 100%;
+  border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(229, 9, 20, 0.2);
+}
+
+.movie-info-section h1 {
+  font-size: 2.5rem;
+  color: #ffffff;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+.movie-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.movie-meta span {
+  padding: 0.5rem 1rem;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  color: #ccc;
+  font-size: 0.875rem;
+}
+
+.movie-meta span.rating {
+  background: rgba(255, 193, 7, 0.2);
+  color: #ffc107;
+}
+
+.movie-plot {
+  color: #b0b0b0;
+  line-height: 1.8;
+  margin-bottom: 2rem;
+  font-size: 1.05rem;
+}
+
+.movie-info-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.movie-info-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.movie-info-row:last-child {
+  border-bottom: none;
+}
+
+.movie-info-row span:first-child {
+  color: #888;
+}
+
+.movie-info-row span:last-child {
+  color: #fff;
+  font-weight: 500;
+}
+
+.movie-price {
+  font-size: 1.5rem;
+  color: #4ade80;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.movie-price span {
+  font-size: 1rem;
+  color: #888;
+  font-weight: 400;
+}
+
+.btn-book {
+  width: 100%;
+  background: linear-gradient(135deg, #e50914, #f40612);
+  color: #ffffff;
+  padding: 1.25rem 2rem;
+  border-radius: 12px;
+  font-size: 1.125rem;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  box-shadow: 0 10px 30px rgba(229, 9, 20, 0.3);
+}
+
+.btn-book:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 40px rgba(229, 9, 20, 0.4);
+}
+
+.btn-book:active {
+  transform: translateY(-1px);
+}
+
+.seat-map-section {
+  padding: 2rem 0;
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 20px;
+}
+
+.btn-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: rgba(255, 255, 255, 0.05);
+  color: #888;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  margin-bottom: 1.5rem;
+  transition: all 0.3s;
+}
+
+.btn-back:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+}
+
+.seat-map-section h2 {
+  color: #ffffff;
+  margin-bottom: 2rem;
+  font-size: 1.75rem;
+}
+
+@media (max-width: 900px) {
+  .movie-content {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .poster-container {
+    position: static;
+    max-width: 300px;
+    margin: 0 auto;
+  }
+}
+
+.not-found {
+  text-align: center;
+  color: #ffffff;
+  font-size: 1.5rem;
+}
+
+/* Trailer Styles */
+.trailer-container {
+  margin-bottom: 2rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  padding: 1.5rem;
+}
+
+.trailer-container h2 {
+  color: #ffffff;
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+}
+
+.trailer-wrapper {
+  position: relative;
+  padding-bottom: 56.25%; /* 16:9 aspect ratio */
+  height: 0;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.trailer-wrapper iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* Theatre Selection Styles */
+.theatre-selection {
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+}
+
+.theatre-selection h3 {
+  color: #ffffff;
+  margin-bottom: 1rem;
+  font-size: 1.25rem;
+}
+
+.theatre-select {
+  width: 100%;
+  padding: 1rem;
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  color: #ffffff;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.theatre-select:focus {
+  outline: none;
+  border-color: #e50914;
+}
+
+.theatre-select option {
+  background: #1a1a2e;
+  color: #ffffff;
+  padding: 1rem;
+}
+
+.btn-book:disabled {
+  background: rgba(255, 255, 255, 0.1);
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.selected-theatre-info {
+  color: #4ade80;
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background: rgba(74, 222, 128, 0.1);
+  border-radius: 12px;
+}
+
+/* General Selection Section Styles */
+.selection-section {
+  margin-bottom: 1.5rem;
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+}
+
+.selection-section h3 {
+  color: #ffffff;
+  margin-bottom: 1rem;
+  font-size: 1.25rem;
+}
+
+/* Date Selection Styles */
+.date-selection {
+  margin-bottom: 1.5rem;
+}
+
+.date-options {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.date-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  background: rgba(255, 255, 255, 0.05);
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  color: #ffffff;
+  cursor: pointer;
+  transition: all 0.3s;
+  min-width: 80px;
+}
+
+.date-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.date-btn.selected {
+  background: rgba(229, 9, 20, 0.2);
+  border-color: #e50914;
+}
+
+.date-btn.today {
+  border-color: rgba(74, 222, 128, 0.5);
+}
+
+.date-label {
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.today-badge {
+  font-size: 0.7rem;
+  background: rgba(74, 222, 128, 0.2);
+  color: #4ade80;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  margin-top: 0.3rem;
+}
+
+/* Shift Selection Styles */
+.shift-selection {
+  margin-bottom: 1.5rem;
+}
+
+.shift-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 0.75rem;
+}
+
+.shift-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1rem;
+  background: rgba(255, 255, 255, 0.05);
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  color: #ffffff;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.shift-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.shift-btn.selected {
+  background: rgba(229, 9, 20, 0.2);
+  border-color: #e50914;
+}
+
+.shift-time {
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin-bottom: 0.3rem;
+}
+
+.shift-name {
+  font-size: 0.8rem;
+  color: #888;
+}
+
+/* Booking Summary Styles */
+.booking-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+}
+
+.summary-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.summary-label {
+  font-size: 0.85rem;
+  color: #888;
+}
+
+.summary-value {
+  font-size: 1rem;
+  color: #4ade80;
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .date-options {
+    justify-content: center;
+  }
+  
+  .date-btn {
+    min-width: 70px;
+    padding: 0.75rem 1rem;
+  }
+  
+  .shift-options {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

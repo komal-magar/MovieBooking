@@ -1,0 +1,160 @@
+.seat-map {
+  background: #1f1f1f;
+  padding: 2rem;
+  border-radius: 12px;
+}
+
+.seat-map-loading {
+  text-align: center;
+  padding: 3rem;
+  color: #a0a0a0;
+}
+
+.seat-map-error {
+  text-align: center;
+  padding: 3rem;
+  color: #f87171;
+  background: rgba(248, 113, 113, 0.1);
+  border-radius: 12px;
+}
+
+.seat-map-error p {
+  margin-bottom: 0.5rem;
+}
+
+.seat-map-error p:last-child {
+  color: #a0a0a0;
+  font-size: 0.875rem;
+}
+
+.screen {
+  background: #3a3a3a;
+  color: #ffffff;
+  padding: 1rem;
+  text-align: center;
+  border-radius: 8px;
+  font-weight: 600;
+  margin-bottom: 2rem;
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.seats-container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.seat-row {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.row-label {
+  width: 24px;
+  color: #a0a0a0;
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+.seat {
+  width: 36px;
+  height: 36px;
+  background: #3a3a3a;
+  border: none;
+  border-radius: 6px;
+  color: #ffffff;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 0.75rem;
+}
+
+.seat:hover:not(:disabled) {
+  background: #e50914;
+  transform: scale(1.1);
+}
+
+.seat.selected {
+  background: #22c55e;
+}
+
+.seat.selected:hover {
+  background: #16a34a;
+}
+
+.seat.booked {
+  background: #dc2626;
+  cursor: not-allowed;
+}
+
+.seat-legend {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #a0a0a0;
+  font-size: 0.875rem;
+}
+
+.legend-seat {
+  width: 24px;
+  height: 24px;
+  border-radius: 4px;
+}
+
+.legend-seat.available {
+  background: #3a3a3a;
+}
+
+.legend-seat.selected {
+  background: #22c55e;
+}
+
+.legend-seat.booked {
+  background: #dc2626;
+}
+
+.seat-summary {
+  text-align: center;
+  padding-top: 1.5rem;
+  border-top: 1px solid #3a3a3a;
+}
+
+.seat-summary p {
+  color: #ffffff;
+  margin-bottom: 0.5rem;
+}
+
+.seat-summary .total {
+  font-size: 1.25rem;
+  color: #e50914;
+  font-weight: 600;
+}
+
+.btn-proceed {
+  background: #e50914;
+  color: #ffffff;
+  padding: 1rem 2rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+  margin-top: 1rem;
+}
+
+.btn-proceed:hover {
+  background: #f40612;
+  transform: translateY(-2px);
+}
